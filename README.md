@@ -33,3 +33,5 @@ docker compose down
 ```bash
 docker compose down -v
 ```
+## azure
+ssh -i /home/krystian/Pobrane/docker_key.pem azureuser@20.215.33.70
